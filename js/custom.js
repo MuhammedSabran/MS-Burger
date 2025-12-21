@@ -30,9 +30,9 @@ $(window).on('load', function () {
 });
 
 // nice select
-$(document).ready(function() {
+$(document).ready(function () {
     $('select').niceSelect();
-  });
+});
 
 /** google_map js **/
 function myMap() {
@@ -45,26 +45,21 @@ function myMap() {
 
 // client section owl carousel
 $(".client_owl-carousel").owlCarousel({
-    loop: true,
+    loop: false,
     margin: 0,
     dots: false,
-    nav: true,
-    navText: [],
+    nav: false,
     autoplay: true,
     autoplayHoverPause: true,
-    navText: [
-        '<i class="fa fa-angle-left" aria-hidden="true"></i>',
-        '<i class="fa fa-angle-right" aria-hidden="true"></i>'
-    ],
     responsive: {
         0: {
             items: 1
         },
         768: {
-            items: 2
+            items: 1
         },
         1000: {
-            items: 2
+            items: 1
         }
     }
 });
